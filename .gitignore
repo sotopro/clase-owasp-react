@@ -1,0 +1,4 @@
+node_modules/
+dist/
+seguridad.log
+.DS_Store
